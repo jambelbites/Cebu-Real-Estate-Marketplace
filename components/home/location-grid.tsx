@@ -1,12 +1,12 @@
 import Image from "next/image";
 
 const locations = [
-  ["Cebu City", "https://images.unsplash.com/photo-1581260466152-d2c5c8c5fd0b?auto=format&fit=crop&w=700&q=82"],
-  ["Mandaue City", "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=82"],
-  ["Lapu-Lapu City", "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=82"],
-  ["Talisay City", "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=82"],
-  ["Liloan", "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=82"],
-  ["Minglanilla", "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=82"],
+  ["Cebu City", "/images/locations/cebucity.jpeg"],
+  ["Mandaue City", "/images/locations/mandauecity.jpeg"],
+  ["Lapu-Lapu City", "/images/locations/lapulapucity.jpeg"],
+  ["Talisay City", "/images/locations/talisaycity.jpeg"],
+  ["Consolacion City", "/images/locations/consolacioncity.jpeg"],
+  ["Minglanilla", "/images/locations/minglanillacity.jpeg"],
 ];
 
 export function LocationGrid() {
